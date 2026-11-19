@@ -1,0 +1,14 @@
+C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\bin\Debug\net10.0\RpgEquipmentSystem.exe
+C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\bin\Debug\net10.0\RpgEquipmentSystem.deps.json
+C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\bin\Debug\net10.0\RpgEquipmentSystem.runtimeconfig.json
+C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\bin\Debug\net10.0\RpgEquipmentSystem.dll
+C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\bin\Debug\net10.0\RpgEquipmentSystem.pdb
+C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\obj\Debug\net10.0\RpgEquipmentSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\obj\Debug\net10.0\RpgEquipmentSystem.AssemblyInfoInputs.cache
+C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\obj\Debug\net10.0\RpgEquipmentSystem.AssemblyInfo.cs
+C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\obj\Debug\net10.0\RpgEquipmentSystem.csproj.CoreCompileInputs.cache
+C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\obj\Debug\net10.0\RpgEquipmentSystem.dll
+C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\obj\Debug\net10.0\refint\RpgEquipmentSystem.dll
+C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\obj\Debug\net10.0\RpgEquipmentSystem.pdb
+C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\obj\Debug\net10.0\RpgEquipmentSystem.genruntimeconfig.cache
+C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\obj\Debug\net10.0\ref\RpgEquipmentSystem.dll
