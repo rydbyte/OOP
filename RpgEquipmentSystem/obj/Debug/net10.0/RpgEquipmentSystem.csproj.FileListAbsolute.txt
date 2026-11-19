@@ -12,3 +12,6 @@ C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\obj\Debug\net10.0\refint\
 C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\obj\Debug\net10.0\RpgEquipmentSystem.pdb
 C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\obj\Debug\net10.0\RpgEquipmentSystem.genruntimeconfig.cache
 C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\obj\Debug\net10.0\ref\RpgEquipmentSystem.dll
+C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\bin\Debug\net10.0\RpgEquipmentSystem.runtimeconfig.dev.json
+C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\obj\Debug\net10.0\RpgEquipmentSystem.sourcelink.json
+C:\Users\ryanl\Documents\GitHub\OOP\RpgEquipmentSystem\obj\Debug\net10.0\RpgEquip.FDD996BB.Up2Date
