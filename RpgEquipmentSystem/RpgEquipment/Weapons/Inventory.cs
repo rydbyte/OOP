@@ -1,14 +1,10 @@
 public class Inventory
 {
-    private List<Weapon> weapons = [];
-    public int count { 
-        get { return weapons.Count; }
-    }
+    private readonly List<Weapon> weapons = [];
+    public int count { get { return weapons.Count; }}
+    public int Count => weapons.Count;
 
-    public double weight { 
-        get { return weapons.Sum(weapon => weapon.weight); }
-    }
-
+    public double weight { get { return weapons.Sum(weapon => weapon.weight); }}
 
     public Inventory(){}
     public Inventory(List<Weapon> weapons)
@@ -16,31 +12,18 @@ public class Inventory
         this.weapons = weapons;
     }
 
-    public void Add(Weapon weapon)
-    {
-        weapons.Add(weapon);
-    }
-
+    public void Add(Weapon weapon) => weapons.Add(weapon);
     public void Remove(Weapon weapon)
     {
         if (weapons.Contains(weapon)){
             weapons.Remove(weapon);
         }
     }
-
-    public void Clear()
-    {
-        weapons.Clear();
-    }
-
-    public List<Weapon> GetAllWeapons()
-    {
-        return weapons;
-    }
-
+    public void Clear() => weapons.Clear();
+    public List<Weapon> GetAllWeapons() => weapons;
     public List<Weapon> Shuffle()
     {
-        Random random = new Random();
+        Random random = new();
 
         for (int i = weapons.Count - 1; i > 0; i--)
         {

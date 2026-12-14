@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RpgEquipmentSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ebc283596b722e20409b91b172aad0f969376e65")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ac1dcc8993811a246038e55deafc6903128ff45a")]
 [assembly: System.Reflection.AssemblyProductAttribute("RpgEquipmentSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RpgEquipmentSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

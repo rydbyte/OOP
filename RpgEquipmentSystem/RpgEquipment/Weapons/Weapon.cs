@@ -1,11 +1,7 @@
 public enum WeaponCategory {Sword, Axe, Bow, Dagger, Staff, Spear, Hammer, Mace, Crossbow, Wand, Scythe, Halberd, Flail, Whip, Claw, Shield, Greatsword, Katana, Rapier, ThrowingKnife, Other}
 
-public class Weapon
+public class Weapon : Equipment
 {
-    public int id = 0;
-    public string name = "";
-    public string description = "";
-    public double weight = 0.0;
     public WeaponCategory weaponType = WeaponCategory.Sword;
     public TimeSpan attackCooldown = TimeSpan.FromSeconds(1);
 
@@ -26,15 +22,10 @@ public class Weapon
         this.description = description;
     }
 
-    public TimeSpan GetAttackCooldown() 
-    {
-        return attackCooldown;
-    }
-    public int GetCooldownInSeconds()
-    {
-        int seconds = (int)Math.Round(attackCooldown.TotalSeconds);
-        return seconds;
-    }
+    public TimeSpan GetAttackCooldown()  => attackCooldown;
+    public int GetCooldownInSeconds() => (int)Math.Round(attackCooldown.TotalSeconds);
+    public override string DescribeAbility() => "Weapon has no special ability";
+
 }
 
 

@@ -1,22 +1,51 @@
-﻿class Program
+﻿using RpgEquipment.Equipment;
+
+partial class Program
 {
     static void Main()
     {
-        Weapon weaponn = new Weapon();
-        weaponn.weight = 3.5;
+        Weapon weaponn = new()
+        {
+            weight = 3.5,
+            value = 12.50m,
+            createdAt = DateTime.UtcNow
+        };
 
-         Weapon weaponnn = new Weapon();
-        weaponnn.weight = 1;
+        Weapon weaponnn = new()
+        {
+            weight = 1,
+            value = 8.00m,
+            createdAt = DateTime.UtcNow
+        };
 
-            Weapon weaponnnn = new Weapon();
-        weaponnnn.weight = 2.25;
-        
-        Inventory inv = new Inventory();
+        Weapon weaponnnn = new()
+        {
+            weight = 2.25,
+            value = 15.00m,
+            createdAt = DateTime.UtcNow
+        };
+
+        Inventory inv = new();
         inv.Add(weapon: weaponn);
         inv.Add(weapon: weaponnn);
         inv.Add(weapon: weaponnnn);
 
-        Console.Write(inv.weight);
-        
+        Sword sword = new(100);
+        sword.name = "Knight Sword";
+        sword.SwordType = SwordType.GreatSword;
+
+        EquipmentSet set = new(200) { BonusPerWeapon = 5 };
+
+        Inventory Inventory = new();
+        Inventory.Add(new Weapon());
+        Inventory.Add(new Weapon());
+        set.AttachInventory(Inventory);
+        set.ToggleActive();
+
+        set.AttachInventory(inv);
+
+        inv.Add(new Weapon());
+
+        Console.WriteLine(set.TotalBonus);
     }
 }
